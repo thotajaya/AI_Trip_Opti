@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+pandas
+amadeus
+chromadb
+sentence-transformers
+# Core AI Libraries (Pinned to compatible versions)
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-core==0.2.38
+langchain-groq==0.1.9
+langchain-huggingface==0.0.3
+langchain-chroma==0.1.3
